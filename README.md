@@ -1,23 +1,69 @@
 <div align="center">
-
+  
 # Rick Januário
-
+  
 **Full-stack developer · Founder of [MilWeb](https://milweb.com.br)**
-
-I build web products end to end — data, APIs and interfaces —  
-with a focus on **premium UI**, **motion** and **real-time 3D**.
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-milweb.com.br-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://milweb.com.br)
+  
+I build web products end to end — APIs, data and interfaces —  
+with a focus on **premium UI**, **scroll-driven motion** and **real-time 3D**.
+  
+<br/>
+  
+[![Portfolio](https://img.shields.io/badge/Portfolio-milweb.com.br-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://milweb.com.br)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Rick_Januário-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rick-januario-41211b238/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
-
+  
 </div>
-
+  
 ---
-
-### Tech stack
-
-```ts
-TypeScript · Next.js · React · Node.js · PostgreSQL · Prisma
-Three.js / R3F · GSAP · Socket.IO · Tailwind · Docker
+  
+### Tech
+  
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,nextjs,react,nodejs,postgres,prisma,threejs,tailwind,docker,git" />
+</p>
+  
+---
+  
+### Featured work
+  
+**[MilWeb](https://github.com/rickjs2005/milweb)** — studio portfolio as an explorable 3D building  
+Interactive headquarters, i18n, motion and performance-aware WebGL.  
+[Live site ↗](https://milweb.com.br)
+  
+**[InkVision](https://github.com/rickjs2005/inkvision)** — multi-tenant SaaS for tattoo studios  
+Quotes, real-time chat, scheduling and AI simulation of artwork on the client’s photo.  
+`Next.js` · `Prisma` · `PostgreSQL` · `Socket.IO` · `BullMQ` · `RLS`
+  
+**[Terral](https://github.com/rickjs2005/terral)** — scroll-driven brand experience  
+Five-chapter journey for a specialty coffee concept, with real-time 3D.  
+[Demo ↗](https://terral-cafe.vercel.app)
+  
+**[Aurex Motors](https://github.com/rickjs2005/aurex-motors)** — cinematic 3D product site  
+Scroll-scripted R3F scenes and a live car configurator.  
+[Demo ↗](https://aurex-motors-ecru.vercel.app)
+  
+**[Atelier Vertex](https://github.com/rickjs2005/atelier-vertex-v2)** — architecture, film on scroll  
+Real construction footage scrubbed 1:1 by scroll — build forward, unbuild back.
+  
+**[MilLead](https://github.com/rickjs2005/millead)** — internal CRM + AI  
+Pipeline, site audits and outreach tooling used to run MilWeb.
+  
+---
+  
+### Focus
+  
+- **Products** — auth, multi-tenant data, jobs, real-time, deploy  
+- **Craft** — scroll storytelling, 3D when it earns the cost, motion with reduced-motion support  
+- **Shippable demos** — concepts that still feel buyable
+  
+---
+  
+### Currently
+  
+Building **InkVision** and running **MilWeb** (premium web experiences & systems · remote · Brazil).
+  
+Open to collaborations and product work.
+  
+**→ [milweb.com.br](https://milweb.com.br)**
+  
+---
