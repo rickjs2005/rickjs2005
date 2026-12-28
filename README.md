@@ -1,77 +1,65 @@
 <div align="center">
-  
+
 # Rick Januário
-  
-**Full-stack developer · Founder of [MilWeb](https://milweb.com.br)**
-  
-I build web products end to end — APIs, data and interfaces —  
-with a focus on **premium UI**, **scroll-driven motion**, **real-time 3D** and **AI agent systems**.
-  
-<br/>
-  
-[![Portfolio](https://img.shields.io/badge/Portfolio-milweb.com.br-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://milweb.com.br)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Rick_Januário-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rick-januario-41211b238/)
-  
+**Full-stack engineer · Creative developer · Founder of MilWeb**
+
+I build software from the first data model to the final interaction.
+
+Web applications, AI agent systems and immersive digital experiences.<br/>
+Based in Brazil · Open to remote collaborations
+
+[![Explore MilWeb](https://img.shields.io/badge/EXPLORE_MILWEB-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://milweb.com.br)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rick-januario-41211b238/)
+
 </div>
-  
+
+## Selected work
+
+### Creative engineering
+
+| Project | What I built |
+| :--- | :--- |
+| **[MilWeb Headquarters](https://github.com/rickjs2005/milweb)** · [Live ↗](https://milweb.com.br) | An explorable 3D studio headquarters: five floors, character selection, guided navigation, multilingual content and a lightweight experience alongside WebGL. |
+| **[Terral](https://github.com/rickjs2005/terral)** · [Demo ↗](https://terral-cafe.vercel.app) | A fictional specialty coffee brand told through real-time 3D, custom shaders and five scroll-driven chapters. |
+| **[Aurex Motors](https://github.com/rickjs2005/aurex-motors)** · [Demo ↗](https://aurex-motors-ecru.vercel.app) | A cinematic concept with an interactive 3D vehicle configurator. |
+| **[Atelier Vertex](https://github.com/rickjs2005/atelier-vertex-v2)** · [Demo ↗](https://atelier-vertex-v2.vercel.app) | Architecture storytelling: scroll as the playback control of a construction film, with reduced-motion support. |
+
+### AI agents and developer tools
+
+| Project | What I built |
+| :--- | :--- |
+| **[My Company AI](https://github.com/rickjs2005/my-company-ai)** | A local Node.js application coordinating Claude Code agents through research, planning, creation and human review. |
+| **[MilWeb Video Studio](https://github.com/rickjs2005/milweb-video-studio)** | A reusable agent skill for audiovisual direction, editable video compositions, local rendering workflows and FFmpeg quality checks. |
+| **[LLM Interview Academy](https://github.com/rickjs2005/llm-interview-academy)** | An interactive voice-based learning tool for AI evaluation and coding interviews. |
+
+### Product engineering
+
+| Project | What I built |
+| :--- | :--- |
+| **[InkVision](https://github.com/rickjs2005/inkvision)** · In development | Multi-tenant tattoo studio SaaS with quotes, real-time chat, scheduling, and AI artwork simulation. PostgreSQL RLS, Prisma, Redis, Socket.IO and BullMQ. |
+| **[MilLead](https://github.com/rickjs2005/millead)** | A CRM for lead prospecting and commercial operations, with a modular backend, pipelines, AI-assisted audits and post-sale automation. |
+| **[Milsaca](https://github.com/rickjs2005/milsaca)** | A multi-tenant SaaS project connecting coffee producers, brokers and the market. |
+
+## How I work
+
+- **Frontend:** TypeScript, React, Next.js, Tailwind CSS.
+- **Creative development:** Three.js, React Three Fiber, GSAP, WebGL.
+- **Backend and data:** Node.js, REST APIs, PostgreSQL, Prisma, Redis, authentication and multi-tenant architecture.
+- **AI systems:** agent orchestration, structured workflows, queues and human-in-the-loop review.
+- **Engineering:** Python automation, Git, Docker, automated tests and deployment.
+
+## Português
+
+Sou desenvolvedor full-stack e fundador da **[MilWeb](https://milweb.com.br)**.
+Crio sistemas, produtos digitais, experiências web imersivas e ferramentas baseadas em agentes de IA.
+Os projetos autorais e conceitos são identificados como tais; cada repositório explica sua arquitetura e estágio.
+
+Para conhecer meu trabalho, visite a **[sede virtual da MilWeb ↗](https://milweb.com.br)**.
+
 ---
-  
-### Tech
-  
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,nextjs,react,nodejs,postgres,prisma,threejs,tailwind,docker,git" />
-</p>
-  
----
-  
-### Featured work
-  
-**[MilWeb](https://github.com/rickjs2005/milweb)** — studio portfolio as an explorable 3D building  
-Interactive headquarters, i18n, motion and performance-aware WebGL.  
-[Live site ↗](https://milweb.com.br)
-  
-**[My Company AI](https://github.com/rickjs2005/my-company-ai)** — local multi-agent social media company  
-Turn Claude Code into a team of agents (research, plan, create, review). Runs on your machine; nothing publishes without your approval.  
-`Node.js` · `pnpm` monorepo · `SQLite` · agent queue · Claude Code bridge
-  
-**[InkVision](https://github.com/rickjs2005/inkvision)** — multi-tenant SaaS for tattoo studios  
-Quotes, real-time chat, scheduling and AI simulation of artwork on the client’s photo.  
-`Next.js` · `Prisma` · `PostgreSQL` · `Socket.IO` · `BullMQ` · `RLS`
-  
-**[Terral](https://github.com/rickjs2005/terral)** — scroll-driven brand experience  
-Five-chapter journey for a specialty coffee concept, with real-time 3D.  
-[Demo ↗](https://terral-cafe.vercel.app)
-  
-**[Aurex Motors](https://github.com/rickjs2005/aurex-motors)** — cinematic 3D product site  
-Scroll-scripted R3F scenes and a live car configurator.  
-[Demo ↗](https://aurex-motors-ecru.vercel.app)
-  
-**[Atelier Vertex](https://github.com/rickjs2005/atelier-vertex-v2)** — architecture, film on scroll  
-Real construction footage scrubbed 1:1 by scroll — build forward, unbuild back.
-  
----
-  
-### Focus
-  
-- **Products** — auth, multi-tenant data, jobs, real-time, deploy  
-- **Craft** — scroll storytelling, 3D when it earns the cost, motion with reduced-motion support  
-- **Agents** — local multi-agent workflows, queues and human-in-the-loop review  
-- **Shippable demos** — concepts that still feel buyable
-  
----
-  
-### Currently
-  
-Building **InkVision** and **My Company AI**, and running **MilWeb**  
-(premium web experiences, systems & AI tools · remote · Brazil).
-  
-Open to collaborations and product work.
-  
-**→ [milweb.com.br](https://milweb.com.br)**
-  
----
-  
+
 <div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=rickjs2005&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117" alt="GitHub stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rickjs2005&layout=compact&theme=dark&hide_border=true&bg_color=0d1117" alt="Top languages" />
+
+[**Explore the studio and its work ↗**](https://milweb.com.br)
+
 </div>
